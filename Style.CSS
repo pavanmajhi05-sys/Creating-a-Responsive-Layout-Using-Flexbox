@@ -1,0 +1,52 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;                  /* Enables Flexbox */
+    justify-content: space-between; /* Space between logo & menu */
+    align-items: center;            /* Vertically center items */
+    padding: 15px 30px;
+    background-color: #333;
+    color: white;
+}
+
+.nav-links {
+    display: flex;                  /* Horizontal menu */
+    gap: 20px;                      /* Space between items */
+    list-style: none;
+}
+
+/* Card Layout */
+.card-container {
+    display: flex;                  /* Enables Flexbox */
+    justify-content: center;        /* Centers cards */
+    gap: 20px;                      /* Space between cards */
+    padding: 30px;
+    flex-wrap: wrap;                /* Moves cards to next row on small screens */
+}
+
+.card {
+    width: 200px;
+    height: 120px;
+    background-color: #4CAF50;
+    color: white;
+    display: flex;                  /* Center text inside card */
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .nav-links {
+        flex-direction: column;     /* Stack nav items vertically */
+        gap: 10px;
+    }
+}
